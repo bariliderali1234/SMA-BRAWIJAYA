@@ -1,0 +1,348 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Galeri foto kegiatan belajar, fasilitas, ekstrakurikuler, dan prestasi siswa SMA Brawijaya.">
+  <meta name="theme-color" content="#071a30">
+  <meta property="og:title" content="Galeri Kegiatan | SMA Brawijaya">
+  <meta property="og:description" content="Dokumentasi kegiatan belajar, fasilitas, ekstrakurikuler, dan prestasi siswa SMA Brawijaya.">
+  <meta property="og:type" content="website">
+  <title>Galeri | SMA Brawijaya</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Poppins:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Lewati ke konten utama</a>
+
+  <header class="site-header" id="siteHeader">
+    <div class="container header-inner">
+      <a class="brand" href="index.html" aria-label="SMA Brawijaya, kembali ke beranda">
+        <span class="brand-mark" aria-hidden="true">SB</span>
+        <span class="brand-text">
+          <strong>SMA Brawijaya</strong>
+          <small>Terakreditasi A &middot; Malang</small>
+        </span>
+      </a>
+
+      <button class="nav-toggle" id="navToggle" type="button" aria-expanded="false" aria-controls="primaryNav" aria-label="Buka menu navigasi">
+        <span class="nav-toggle-bar"></span>
+        <span class="nav-toggle-bar"></span>
+        <span class="nav-toggle-bar"></span>
+      </button>
+
+      <nav class="primary-nav" id="primaryNav" aria-label="Navigasi utama">
+        <ul class="nav-list">
+          <li><a href="index.html">Beranda</a></li>
+          <li><a href="profil.html">Profil</a></li>
+          <li><a href="program.html">Program</a></li>
+          <li><a href="ppdb.html">PPDB</a></li>
+          <li><a href="galeri.html" class="active" aria-current="page">Galeri</a></li>
+          <li><a href="kontak.html">Kontak</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="page-hero" aria-labelledby="pageTitle">
+      <div class="container">
+        <nav class="breadcrumb" aria-label="Breadcrumb">
+          <a href="index.html">Beranda</a>
+          <span aria-hidden="true">/</span>
+          <span aria-current="page">Galeri</span>
+        </nav>
+        <h1 id="pageTitle">Galeri Kegiatan Sekolah</h1>
+        <p>Potret keseharian siswa, ruang belajar, kegiatan ekstrakurikuler, dan momen kebanggaan keluarga besar SMA Brawijaya.</p>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="galeriTitle">
+      <div class="container">
+        <div class="section-head section-head--center reveal">
+          <span class="eyebrow">Dokumentasi</span>
+          <h2 id="galeriTitle" class="section-title">Cerita yang kami rawat bersama</h2>
+          <p class="lead">Gunakan filter di bawah untuk melihat foto berdasarkan kategori. Seluruh foto bersifat ilustratif dan bersumber dari Unsplash.</p>
+        </div>
+
+        <div class="gallery-toolbar reveal">
+          <div class="filter-bar" role="group" aria-label="Filter kategori galeri">
+            <button class="filter-btn is-active" type="button" data-filter="all" aria-pressed="true">Semua</button>
+            <button class="filter-btn" type="button" data-filter="belajar" aria-pressed="false">Kegiatan Belajar</button>
+            <button class="filter-btn" type="button" data-filter="fasilitas" aria-pressed="false">Fasilitas</button>
+            <button class="filter-btn" type="button" data-filter="ekskul" aria-pressed="false">Ekstrakurikuler</button>
+            <button class="filter-btn" type="button" data-filter="prestasi" aria-pressed="false">Prestasi</button>
+          </div>
+          <p class="filter-count"><strong id="galleryCount">15</strong> foto ditampilkan</p>
+        </div>
+
+        <div class="gallery-grid" id="galleryGrid">
+          <figure class="gallery-item" data-category="belajar">
+            <div class="gallery-media">
+              <span class="gallery-badge">Kegiatan Belajar</span>
+              <img src="https://images.unsplash.com/photo-1503676260728-1c00da094a0b?auto=format&fit=crop&w=900&q=80" alt="Tumpukan buku, apel, dan alat tulis di atas meja belajar" loading="lazy">
+            </div>
+            <figcaption class="gallery-caption">
+              <strong>Perlengkapan belajar di ruang literasi</strong>
+              <span class="img-credit">Sumber: Unsplash</span>
+            </figcaption>
+          </figure>
+
+          <figure class="gallery-item" data-category="belajar">
+            <div class="gallery-media">
+              <span class="gallery-badge">Kegiatan Belajar</span>
+              <img src="https://images.unsplash.com/photo-1427504494785-3a9ca7044f45?auto=format&fit=crop&w=900&q=80" alt="Siswa menelusuri lorong rak buku di perpustakaan" loading="lazy">
+            </div>
+            <figcaption class="gallery-caption">
+              <strong>Menjelajahi koleksi perpustakaan</strong>
+              <span class="img-credit">Sumber: Unsplash</span>
+            </figcaption>
+          </figure>
+
+          <figure class="gallery-item" data-category="belajar">
+            <div class="gallery-media">
+              <span class="gallery-badge">Kegiatan Belajar</span>
+              <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=900&q=80" alt="Sekelompok siswa berdiskusi dengan laptop di meja" loading="lazy">
+            </div>
+            <figcaption class="gallery-caption">
+              <strong>Kolaborasi proyek siswa</strong>
+              <span class="img-credit">Sumber: Unsplash</span>
+            </figcaption>
+          </figure>
+
+          <figure class="gallery-item" data-category="belajar">
+            <div class="gallery-media">
+              <span class="gallery-badge">Kegiatan Belajar</span>
+              <img src="https://images.unsplash.com/photo-1571260899304-425eee4c7efc?auto=format&fit=crop&w=900&q=80" alt="Siswa mengikuti pembelajaran di dalam kelas" loading="lazy">
+            </div>
+            <figcaption class="gallery-caption">
+              <strong>Suasana pembelajaran di kelas</strong>
+              <span class="img-credit">Sumber: Unsplash</span>
+            </figcaption>
+          </figure>
+
+          <figure class="gallery-item" data-category="fasilitas">
+            <div class="gallery-media">
+              <span class="gallery-badge">Fasilitas</span>
+              <img src="https://images.unsplash.com/photo-1562774053-701939374585?auto=format&fit=crop&w=900&q=80" alt="Gedung sekolah dengan halaman hijau yang luas" loading="lazy">
+            </div>
+            <figcaption class="gallery-caption">
+              <strong>Gedung utama sekolah</strong>
+              <span class="img-credit">Sumber: Unsplash</span>
+            </figcaption>
+          </figure>
+
+          <figure class="gallery-item" data-category="fasilitas">
+            <div class="gallery-media">
+              <span class="gallery-badge">Fasilitas</span>
+              <img src="https://images.unsplash.com/photo-1580582932707-520aed937b7b?auto=format&fit=crop&w=900&q=80" alt="Ruang kelas dengan meja dan kursi yang rapi" loading="lazy">
+            </div>
+            <figcaption class="gallery-caption">
+              <strong>Ruang kelas modern</strong>
+              <span class="img-credit">Sumber: Unsplash</span>
+            </figcaption>
+          </figure>
+
+          <figure class="gallery-item" data-category="fasilitas">
+            <div class="gallery-media">
+              <span class="gallery-badge">Fasilitas</span>
+              <img src="https://images.unsplash.com/photo-1532094349884-543bc11b234d?auto=format&fit=crop&w=900&q=80" alt="Peralatan gelas laboratorium sains yang tertata" loading="lazy">
+            </div>
+            <figcaption class="gallery-caption">
+              <strong>Laboratorium sains</strong>
+              <span class="img-credit">Sumber: Unsplash</span>
+            </figcaption>
+          </figure>
+
+          <figure class="gallery-item" data-category="fasilitas">
+            <div class="gallery-media">
+              <span class="gallery-badge">Fasilitas</span>
+              <img src="https://images.unsplash.com/photo-1606761568499-6d2451b23c66?auto=format&fit=crop&w=900&q=80" alt="Aula pertemuan dengan kursi berjajar dan layar proyektor" loading="lazy">
+            </div>
+            <figcaption class="gallery-caption">
+              <strong>Aula serbaguna sekolah</strong>
+              <span class="img-credit">Sumber: Unsplash</span>
+            </figcaption>
+          </figure>
+
+          <figure class="gallery-item" data-category="ekskul">
+            <div class="gallery-media">
+              <span class="gallery-badge">Ekstrakurikuler</span>
+              <img src="https://images.unsplash.com/photo-1551958219-acbc608c6377?auto=format&fit=crop&w=900&q=80" alt="Tiga bola sepak di lapangan latihan" loading="lazy">
+            </div>
+            <figcaption class="gallery-caption">
+              <strong>Perlengkapan latihan sepak bola</strong>
+              <span class="img-credit">Sumber: Unsplash</span>
+            </figcaption>
+          </figure>
+
+          <figure class="gallery-item" data-category="ekskul">
+            <div class="gallery-media">
+              <span class="gallery-badge">Ekstrakurikuler</span>
+              <img src="https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?auto=format&fit=crop&w=900&q=80" alt="Mikrofon klasik untuk latihan vokal" loading="lazy">
+            </div>
+            <figcaption class="gallery-caption">
+              <strong>Latihan musik dan vokal</strong>
+              <span class="img-credit">Sumber: Unsplash</span>
+            </figcaption>
+          </figure>
+
+          <figure class="gallery-item" data-category="ekskul">
+            <div class="gallery-media">
+              <span class="gallery-badge">Ekstrakurikuler</span>
+              <img src="https://images.unsplash.com/photo-1529156069898-49953e39b3ac?auto=format&fit=crop&w=900&q=80" alt="Sekelompok siswa duduk bersama di tepi pantai" loading="lazy">
+            </div>
+            <figcaption class="gallery-caption">
+              <strong>Kebersamaan anggota ekstrakurikuler</strong>
+              <span class="img-credit">Sumber: Unsplash</span>
+            </figcaption>
+          </figure>
+
+          <figure class="gallery-item" data-category="ekskul">
+            <div class="gallery-media">
+              <span class="gallery-badge">Ekstrakurikuler</span>
+              <img src="https://images.unsplash.com/photo-1461896836934-ffe607ba8211?auto=format&fit=crop&w=900&q=80" alt="Atlet berlatih lari di lintasan" loading="lazy">
+            </div>
+            <figcaption class="gallery-caption">
+              <strong>Latihan atletik</strong>
+              <span class="img-credit">Sumber: Unsplash</span>
+            </figcaption>
+          </figure>
+
+          <figure class="gallery-item" data-category="prestasi">
+            <div class="gallery-media">
+              <span class="gallery-badge">Prestasi</span>
+              <img src="https://images.unsplash.com/photo-1627556704302-624286467c65?auto=format&fit=crop&w=900&q=80" alt="Topi toga dilempar sebagai simbol kelulusan" loading="lazy">
+            </div>
+            <figcaption class="gallery-caption">
+              <strong>Wisuda dan pelepasan siswa</strong>
+              <span class="img-credit">Sumber: Unsplash</span>
+            </figcaption>
+          </figure>
+
+          <figure class="gallery-item" data-category="prestasi">
+            <div class="gallery-media">
+              <span class="gallery-badge">Prestasi</span>
+              <img src="https://images.unsplash.com/photo-1531482615713-2afd69097998?auto=format&fit=crop&w=900&q=80" alt="Dua siswa bekerja bersama dengan laptop" loading="lazy">
+            </div>
+            <figcaption class="gallery-caption">
+              <strong>Kolaborasi karya digital siswa</strong>
+              <span class="img-credit">Sumber: Unsplash</span>
+            </figcaption>
+          </figure>
+
+          <figure class="gallery-item" data-category="prestasi">
+            <div class="gallery-media">
+              <span class="gallery-badge">Prestasi</span>
+              <img src="https://images.unsplash.com/photo-1541339907198-e08756dedf3f?auto=format&fit=crop&w=900&q=80" alt="Para lulusan melemparkan topi toga ke udara" loading="lazy">
+            </div>
+            <figcaption class="gallery-caption">
+              <strong>Upacara kelulusan</strong>
+              <span class="img-credit">Sumber: Unsplash</span>
+            </figcaption>
+          </figure>
+        </div>
+
+        <p class="empty-state" id="galleryEmpty" hidden>Belum ada foto pada kategori ini.</p>
+
+        <p class="form-note">
+          Seluruh foto dalam galeri ini bersifat ilustratif dan digunakan untuk keperluan
+          pembelajaran. Kredit sumber dicantumkan di bawah setiap foto.
+        </p>
+      </div>
+    </section>
+
+    <section class="section section-tight" aria-labelledby="ctaGaleriTitle">
+      <div class="container">
+        <div class="cta-band reveal">
+          <div>
+            <span class="eyebrow eyebrow--light">Kunjungan Sekolah</span>
+            <h2 id="ctaGaleriTitle">Ingin melihat suasana belajar secara langsung?</h2>
+            <p>Hubungi panitia untuk mengatur kunjungan sekolah atau konsultasi PPDB bersama guru pendamping.</p>
+          </div>
+          <div class="cta-actions">
+            <a class="btn btn-gold" href="kontak.html">Hubungi Kami</a>
+            <a class="btn btn-outline-light" href="ppdb.html">Info PPDB</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a class="brand brand--footer" href="index.html" aria-label="SMA Brawijaya, kembali ke beranda">
+            <span class="brand-mark" aria-hidden="true">SB</span>
+            <span class="brand-text">
+              <strong>SMA Brawijaya</strong>
+              <small>Terakreditasi A &middot; Malang</small>
+            </span>
+          </a>
+          <p>Sekolah menengah atas yang berfokus pada pembentukan karakter, literasi, dan kompetensi abad ke-21 dalam lingkungan belajar yang aman dan inklusif.</p>
+          <div class="social-links" aria-label="Media sosial SMA Brawijaya">
+            <a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer" aria-label="Instagram (contoh)">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><path d="M17.5 6.5h.01"/></svg>
+            </a>
+            <a href="https://www.youtube.com/" target="_blank" rel="noopener noreferrer" aria-label="YouTube (contoh)">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2.5 17a24.12 24.12 0 0 1 0-10 2 2 0 0 1 1.4-1.4 49.56 49.56 0 0 1 16.2 0A2 2 0 0 1 21.5 7a24.12 24.12 0 0 1 0 10 2 2 0 0 1-1.4 1.4 49.55 49.55 0 0 1-16.2 0A2 2 0 0 1 2.5 17"/><path d="m10 15 5-3-5-3z"/></svg>
+            </a>
+            <a href="https://www.facebook.com/" target="_blank" rel="noopener noreferrer" aria-label="Facebook (contoh)">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+            </a>
+          </div>
+        </div>
+
+        <div>
+          <h3>Tautan Cepat</h3>
+          <ul class="footer-links">
+            <li><a href="index.html">Beranda</a></li>
+            <li><a href="profil.html">Profil Sekolah</a></li>
+            <li><a href="program.html">Program &amp; Ekstrakurikuler</a></li>
+            <li><a href="ppdb.html">PPDB 2027/2028</a></li>
+            <li><a href="galeri.html">Galeri Kegiatan</a></li>
+            <li><a href="kontak.html">Kontak</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h3>Informasi</h3>
+          <ul class="footer-links">
+            <li><a href="profil.html#sejarah">Sejarah Singkat</a></li>
+            <li><a href="profil.html#fasilitas">Fasilitas Utama</a></li>
+            <li><a href="program.html#akademik">Program Akademik</a></li>
+            <li><a href="program.html#ekstrakurikuler">Ekstrakurikuler</a></li>
+            <li><a href="ppdb.html#jadwal">Jadwal PPDB</a></li>
+            <li><a href="kontak.html#peta">Lokasi Sekolah</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h3>Hubungi Kami</h3>
+          <address class="footer-contact">
+            <span>Jl. Ahmad Yani No. 128, Klojen,<br>Kota Malang, Jawa Timur 65118</span>
+            <a href="tel:+623415550128">(0341) 555-0128</a>
+            <a href="mailto:info@smabrawijaya.sch.id">info@smabrawijaya.sch.id</a>
+            <span>Senin&ndash;Jumat, 07.00&ndash;16.00 WIB</span>
+          </address>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; <span data-year>2026</span> SMA Brawijaya. Seluruh hak cipta dilindungi.</p>
+        <p class="footer-note">Situs ini merupakan profil sekolah fiktif untuk keperluan pembelajaran.</p>
+        <p class="footer-credit">Dibuat untuk tugas mata kuliah Literasi Digital</p>
+      </div>
+    </div>
+  </footer>
+
+  <button class="to-top" id="toTop" type="button" aria-label="Kembali ke atas">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m18 15-6-6-6 6"/></svg>
+  </button>
+  <script src="js/script.js" defer></script>
+</body>
+</html>
