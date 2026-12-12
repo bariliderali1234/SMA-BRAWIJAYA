@@ -5,7 +5,7 @@ Website profil sekolah statis **SMA Brawijaya (Terakreditasi A · Malang)** yang
 ## Tautan Proyek
 - **Website Live (GitHub Pages):** https://bariliderali1234.github.io/SMA-BRAWIJAYA/
 - **Repositori GitHub:** https://github.com/bariliderali1234/SMA-BRAWIJAYA
-- **Papan Kerja (Trello):** `[Tempel link board Trello kelompok di sini]`
+- **Papan Kerja (Trello):** `https://trello.com/invite/b/6b1a7594d53629b9a66a8367/ATTI41651d1646aaea8cccc2a8d3203d14b46F2587D3/literasi-digital-kelas-h6a1-kelompok-1`
 
 ## Fitur & Halaman Utama
 1. **Beranda (`index.html`)** — Bagian *hero* pengumuman PPDB 2027/2028, ringkasan keunggulan sekolah, serta kabar dan pengumuman terbaru.
